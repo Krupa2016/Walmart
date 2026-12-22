@@ -33,7 +33,7 @@ models:
   walmart_project:
     silver_t:
       +schema: silver_t
-      +materialized: incremental
+      +materialized: table
     silver_b:
       +schema: silver_b
       +materialized: table
