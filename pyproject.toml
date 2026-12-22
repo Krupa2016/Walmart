@@ -7,7 +7,10 @@ authors = [
     { name = "Krupa2016", email = "krupagurav16@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "dbt-bigquery<2",
+    "dbt-core<2",
+]
 
 [project.scripts]
 walmart = "walmart:main"

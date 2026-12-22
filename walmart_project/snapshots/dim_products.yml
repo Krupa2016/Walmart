@@ -1,0 +1,9 @@
+snapshots:
+  - name: dim_products
+    relation: ref('eph_products')
+    config:
+      schema: gold
+      unique_key: product_id
+      strategy: timestamp
+      updated_at: product_updated_timestamp
+      dbt_valid_to_current: "timestamp('9999-12-31')"
