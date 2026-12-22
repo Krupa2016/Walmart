@@ -1,0 +1,10 @@
+sources:
+  - name: walmart
+    schema: bronze
+    tables:
+      - name: customers
+      - name: stores
+      - name: products
+      - name: employees
+      - name: orders
+      - name: order_items
